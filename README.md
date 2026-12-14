@@ -1,6 +1,26 @@
-# seiichinagi-create
+# 自己紹介
+
+病院の薬剤師です。仕事の道具、楽器、作曲の道具を、AIと一緒に作っています。
+
+いま考えているのは、AIの性能そのものより、その手前の問題です。**AIが案を出す速さに、確かめる力が追いつかない。** 道具を作るうちに、ここに行き着きました。
+
+> 構想能力の増幅装置には、同等以上の自己反証能力が必要になる。
+
+### 取り組んでいる問い
+
+- **自己反証**：案を出す規則を1つ足すなら、崩す規則も足す。反証が検出より少なければ、プログラムが動かない。結果は「残った・確かめきれない・崩れた」の3つに分け、反証の側も疑う。
+- **評価者の限界**：自分の採点で案の作り方を3回比べたが、差は出なかった。同じ案をもう一度見せると、答えの一致は偶然とほとんど変わらなかった（4組12枚の小さな確認）。物差しができるまで、案の作り方を自動で進化させる計画は止めている。
+- **評価のすり抜け**：自分を改良する仕組みに、自分の物差しを触らせない。採用を決める評価は、進化の対象から切り離す。
+- **AIの合議の丸め**：同じモデルに別の人格を与えても、無難な真ん中に集まりやすい。一致は正しさの証拠にならない。→ [llm-committee-decontamination](https://github.com/seiichinagi-create/llm-committee-decontamination)
+- **人の裁定の寿命**：裁定には前提を付け、前提が変わったら見直す。返事がないときにどうなるかも先に書く。取り消しにくいことは、返事がなければ何もしない。
+
+どれも個人の小さな実験で、確立した結果ではありません。反証を歓迎します。
+
+<sub>**In English:** Hospital pharmacist in Japan, building clinical tools, instruments and composition software with AI. Current question: an amplifier of ideas needs at least as much power to refute itself. Small personal experiments, not established results. Please falsify.</sub>
 
 ---
+
+
 
 ## Claudeによる総合レビュー（2026年12月）
 
